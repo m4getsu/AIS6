@@ -1,0 +1,17 @@
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.Form1.resources
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.csproj.GenerateResource.cache
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.AssemblyInfoInputs.cache
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.AssemblyInfo.cs
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.csproj.CoreCompileInputs.cache
+c:\Users\kosty\source\repos\AIS6\AIS6\bin\Debug\net8.0-windows\AIS6.exe
+c:\Users\kosty\source\repos\AIS6\AIS6\bin\Debug\net8.0-windows\AIS6.deps.json
+c:\Users\kosty\source\repos\AIS6\AIS6\bin\Debug\net8.0-windows\AIS6.runtimeconfig.json
+c:\Users\kosty\source\repos\AIS6\AIS6\bin\Debug\net8.0-windows\AIS6.dll
+c:\Users\kosty\source\repos\AIS6\AIS6\bin\Debug\net8.0-windows\AIS6.pdb
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.dll
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\refint\AIS6.dll
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.pdb
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.genruntimeconfig.cache
+c:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\ref\AIS6.dll
+C:\Users\kosty\source\repos\AIS6\AIS6\obj\Debug\net8.0-windows\AIS6.sourcelink.json
