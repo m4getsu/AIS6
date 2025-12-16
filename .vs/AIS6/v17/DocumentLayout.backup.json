@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\kosty\\source\\repos\\AIS6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|c:\\users\\kosty\\source\\repos\\ais6\\ais6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|solutionrelative:ais6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|c:\\users\\kosty\\source\\repos\\ais6\\ais6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|solutionrelative:ais6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|c:\\users\\kosty\\source\\repos\\ais6\\ais6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|solutionrelative:ais6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{82A974F2-0A68-4FB5-96F0-164BDFF197DB}|AIS6\\AIS6.csproj|c:\\users\\kosty\\source\\repos\\ais6\\ais6\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,12 +38,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "AIS6\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.Designer.cs*",
-              "RelativeToolTip": "AIS6\\Form1.Designer.cs*",
+              "ToolTip": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.Designer.cs",
+              "RelativeToolTip": "AIS6\\Form1.Designer.cs",
               "ViewState": "AgIAACUCAAAAAAAAAAAcwEgCAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T04:21:26.598Z",
@@ -51,13 +51,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.cs",
               "RelativeDocumentMoniker": "AIS6\\Form1.cs",
-              "ToolTip": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.cs*",
-              "RelativeToolTip": "AIS6\\Form1.cs*",
-              "ViewState": "AgIAAL8BAAAAAAAAAAAcwOIBAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\kosty\\source\\repos\\AIS6\\AIS6\\Form1.cs",
+              "RelativeToolTip": "AIS6\\Form1.cs",
+              "ViewState": "AgIAAL4BAAAAAAAAAAAcwOEBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T04:21:12.661Z",
               "EditorCaption": ""
@@ -72,8 +72,7 @@
               "RelativeToolTip": "AIS6\\Properties\\Settings.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-16T04:16:49.282Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-16T04:16:49.282Z"
             }
           ]
         }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIS6")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa246fab8da4f3743e6e8781bf3f20f712c6800f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75789f7ee8621b0d9f0bd9190dd5226f0b252268")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIS6")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIS6")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
